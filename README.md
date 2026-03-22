@@ -1,0 +1,2 @@
+# Malkaa-dev
+{   "name": "Malkaa Calculator",   "short_name": "Calculator",   "start_url": ".",   "display": "standalone",   "background_color": "#0f172a",   "theme_color": "#38bdf8",   "icons": [     {       "src": "icon.png",       "sizes": "192x192",       "type": "image/png"     }   ] }
